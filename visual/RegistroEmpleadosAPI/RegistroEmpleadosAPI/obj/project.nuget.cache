@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "niuP2PRiKRw=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\yaira\\OneDrive\\Documentos\\TALLER DE BASE DE DATOS\\TEMA-3 TBD\\visual\\RegistroEmpleadosAPI\\RegistroEmpleadosAPI\\RegistroEmpleadosAPI.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\yaira\\.nuget\\packages\\dapper\\2.1.89\\dapper.2.1.89.nupkg.sha512",
+    "C:\\Users\\yaira\\.nuget\\packages\\npgsql\\10.0.3\\npgsql.10.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}

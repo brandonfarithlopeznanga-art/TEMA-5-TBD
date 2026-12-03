@@ -1,0 +1,24 @@
+info:
+  name: Registrar producto
+  type: http
+  seq: 3
+
+http:
+  method: POST
+  url: http://127.0.0.1:3001/productos
+  body:
+    type: json
+    data: |-
+      {
+          "nombre": "Pantalla ",
+          "precio": 80,
+          "stock": 2
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
